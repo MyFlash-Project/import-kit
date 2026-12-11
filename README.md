@@ -16,7 +16,7 @@ Your application provides a small adapter that describes the columns and persist
 
 - PHP 8.2+
 - Laravel 12 or 13
-- `phpoffice/phpspreadsheet` is optional and only needed for XLSX/XLS files and Excel template generation
+- `phpoffice/phpspreadsheet` (installed automatically; enables XLSX/XLS files and Excel template generation)
 
 ## Installation
 
@@ -279,7 +279,7 @@ try {
 ## CSV and spreadsheet notes
 
 - CSV parsing uses native `fgetcsv`, not a third-party CSV package.
-- XLSX/XLS/ODS support requires `phpoffice/phpspreadsheet`. The package suggests it rather than requiring it so CSV-only projects stay lean.
+- XLSX/XLS/ODS support is available by default through `phpoffice/phpspreadsheet`.
 - Excel serial dates are normalized to `Y-m-d` when a column is marked with `date: true`.
 - Header matching is case-insensitive, trims BOM/whitespace, and accepts aliases.
 

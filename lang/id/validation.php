@@ -16,7 +16,7 @@ return [
     'missing_columns' => 'Kolom wajib tidak ditemukan: :columns.',
     'duplicate_columns' => 'Kolom duplikat: :columns.',
     'unsupported_file_type' => 'Tipe file tidak didukung: :extension.',
-    'missing_spreadsheet_dependency' => 'Dukungan XLSX/XLS membutuhkan phpoffice/phpspreadsheet. Jalankan: composer require phpoffice/phpspreadsheet.',
+    'missing_spreadsheet_dependency' => 'Dukungan spreadsheet tidak tersedia karena phpoffice/phpspreadsheet belum terpasang. Jalankan: composer install.',
     'empty_file' => 'File yang diunggah kosong atau tidak memiliki baris header.',
     'no_valid_rows' => 'File tidak memiliki baris yang valid.',
     'invalid_file' => 'File yang diunggah tidak valid.',

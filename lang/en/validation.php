@@ -16,7 +16,7 @@ return [
     'missing_columns' => 'Missing required column(s): :columns.',
     'duplicate_columns' => 'Duplicate column(s): :columns.',
     'unsupported_file_type' => 'Unsupported file type: :extension.',
-    'missing_spreadsheet_dependency' => 'XLSX/XLS support requires phpoffice/phpspreadsheet. Run: composer require phpoffice/phpspreadsheet.',
+    'missing_spreadsheet_dependency' => 'Spreadsheet support is unavailable because phpoffice/phpspreadsheet is not installed. Run: composer install.',
     'empty_file' => 'The uploaded file is empty or has no header row.',
     'no_valid_rows' => 'The file does not contain any valid rows.',
     'invalid_file' => 'The uploaded file is invalid.',
