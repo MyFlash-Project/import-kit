@@ -1,0 +1,64 @@
+{
+    "name": "myflash-project/import-kit",
+    "description": "Reusable, storage-agnostic import engine for Laravel.",
+    "keywords": [
+        "laravel",
+        "import",
+        "csv",
+        "xlsx",
+        "bulk-import"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "homepage": "https://github.com/MyFlash-Project/import-kit",
+    "support": {
+        "issues": "https://github.com/MyFlash-Project/import-kit/issues",
+        "source": "https://github.com/MyFlash-Project/import-kit"
+    },
+    "authors": [
+        {
+            "name": "MyFlash",
+            "homepage": "https://myflash.co.id"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/database": "^12.0|^13.0",
+        "illuminate/filesystem": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/queue": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpoffice/phpspreadsheet": "^2.1|^3.0|^4.0|^5.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "suggest": {
+        "phpoffice/phpspreadsheet": "Required for XLSX/XLS parsing and Excel template generation (^2.1|^3.0|^4.0|^5.0)."
+    },
+    "autoload": {
+        "psr-4": {
+            "MyFlash\\ImportKit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MyFlash\\ImportKit\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MyFlash\\ImportKit\\ImportKitServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
