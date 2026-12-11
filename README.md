@@ -231,6 +231,10 @@ public function template(TemplateBuilder $builder)
 }
 ```
 
+## Context serialization
+
+`ImportContext` is serialized into the queued job. Store only scalar values or arrays (for example `tenant_id`, `branch_id`, `user_id`), not Eloquent models or closures.
+
 ## Events
 
 Listen to these events to send notifications or update your UI:
